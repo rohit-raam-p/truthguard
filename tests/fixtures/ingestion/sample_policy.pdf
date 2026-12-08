@@ -1,0 +1,113 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 343 >>
+stream
+BT /F1 14 Tf 50 740 Td <00540072006100760065006C0020005200650069006D00620075007200730065006D0065006E007400200050006F006C006900630079> Tj ET
+BT /F1 14 Tf 50 704 Td <00540072006100760065006C0020007200650069006D00620075007200730065006D0065006E00740020006C0069006D00690074003A002020B90035002C00300030003000200070006500720020006400610079002E> Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 567 >>
+stream
+BT /F1 14 Tf 50 740 Td <0043006C00610069006D007300200061006E006400200061007000700072006F00760061006C0073> Tj ET
+BT /F1 14 Tf 50 704 Td <0045006D0070006C006F00790065006500730020006D0075007300740020007300750062006D0069007400200063006C00610069006D0073002000770069007400680069006E00200033003000200064006100790073002E> Tj ET
+BT /F1 14 Tf 50 668 Td <004D0061006E006100670065007200200061007000700072006F00760061006C00200069007300200072006500710075006900720065006400200066006F007200200063006C00610069006D0073002000610062006F00760065002020B900310030002C003000300030002E> Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type0 /BaseFont /TruthGuardUnicode /Encoding /Identity-H /DescendantFonts [8 0 R] /ToUnicode 9 0 R >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /CIDFontType2 /BaseFont /TruthGuardUnicode /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> /FontDescriptor 10 0 R /DW 1000 /CIDToGIDMap /Identity >>
+endobj
+9 0 obj
+<< /Length 842 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<0000> <FFFF>
+endcodespacerange
+37 beginbfchar
+<0020> <0020>
+<002C> <002C>
+<002E> <002E>
+<0030> <0030>
+<0031> <0031>
+<0033> <0033>
+<0035> <0035>
+<003A> <003A>
+<0043> <0043>
+<0045> <0045>
+<004D> <004D>
+<0050> <0050>
+<0052> <0052>
+<0054> <0054>
+<0061> <0061>
+<0062> <0062>
+<0063> <0063>
+<0064> <0064>
+<0065> <0065>
+<0066> <0066>
+<0067> <0067>
+<0068> <0068>
+<0069> <0069>
+<006C> <006C>
+<006D> <006D>
+<006E> <006E>
+<006F> <006F>
+<0070> <0070>
+<0071> <0071>
+<0072> <0072>
+<0073> <0073>
+<0074> <0074>
+<0075> <0075>
+<0076> <0076>
+<0077> <0077>
+<0079> <0079>
+<20B9> <20B9>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+10 0 obj
+<< /Type /FontDescriptor /FontName /TruthGuardUnicode /Flags 4 /FontBBox [0 0 1000 1000] /ItalicAngle 0 /Ascent 800 /Descent -200 /CapHeight 700 /StemV 80 >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000000647 00000 n 
+0000000773 00000 n 
+0000001391 00000 n 
+0000001533 00000 n 
+0000001747 00000 n 
+0000002640 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+2814
+%%EOF
